@@ -4,7 +4,7 @@
 [![GitHub Release](https://img.shields.io/github/v/release/2civics/Asus-DNS-Watchdog?label=GitHub%20Release&color=A371F7&cacheSeconds=3600)](https://github.com/2civics/Asus-DNS-Watchdog/releases/tag/v1.0.0)
 [![PowerShell 5.1 | 7.x](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.x-5391FE)](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog/1.0.0)
 [![Platform Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6)](https://github.com/2civics/Asus-DNS-Watchdog)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 [PowerShell Gallery](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog/1.0.0) | [GitHub Releases](https://github.com/2civics/Asus-DNS-Watchdog/releases/tag/v1.0.0) | [Report an Issue](https://github.com/2civics/Asus-DNS-Watchdog/issues)
 

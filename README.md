@@ -1,12 +1,12 @@
 # Asus DNS Watchdog (`Asus_DNS_Watchdog.ps1`)
 
-[![PowerShell Gallery](https://img.shields.io/powershellgallery/v/Asus_DNS_Watchdog?label=PowerShell%20Gallery&color=38BDF8&cacheSeconds=3600)](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog/1.0.0)
-[![GitHub Release](https://img.shields.io/github/v/release/2civics/Asus-DNS-Watchdog?label=GitHub%20Release&color=A371F7&cacheSeconds=3600)](https://github.com/2civics/Asus-DNS-Watchdog/releases/tag/v1.0.0)
-[![PowerShell 5.1 | 7.x](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.x-5391FE)](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog/1.0.0)
+[![PowerShell Gallery](https://img.shields.io/powershellgallery/v/Asus_DNS_Watchdog?label=PowerShell%20Gallery&color=38BDF8&cacheSeconds=3600)](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog/)
+[![GitHub Release](https://img.shields.io/github/v/release/2civics/Asus-DNS-Watchdog?label=GitHub%20Release&color=A371F7&cacheSeconds=3600)](https://github.com/2civics/Asus-DNS-Watchdog/releases/latest)
+[![PowerShell 5.1 | 7.x](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.x-5391FE)](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog/)
 [![Platform Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6)](https://github.com/2civics/Asus-DNS-Watchdog)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[PowerShell Gallery](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog/1.0.0) | [GitHub Releases](https://github.com/2civics/Asus-DNS-Watchdog/releases/tag/v1.0.0) | [Report an Issue](https://github.com/2civics/Asus-DNS-Watchdog/issues)
+[PowerShell Gallery](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog/) | [GitHub Releases](https://github.com/2civics/Asus-DNS-Watchdog/releases/latest) | [Report an Issue](https://github.com/2civics/Asus-DNS-Watchdog/issues)
 
 A dark-mode Windows WPF GUI that audits, deploys, and self-heals a persistent `iptables` Port 53 DNS redirect watchdog on ASUS routers over SSH—serving as a drop-in replacement for the missing **DNS Director** feature on stock ASUSWRT routers such as the **ASUS ZenWiFi XT8 v2**.
 
@@ -311,6 +311,11 @@ If guest interfaces appear on a separate bridge, duplicate the `iptables` and `i
 * [**Asus-Nat-View**](https://github.com/2civics/Asus-Nat-View) — Dark-mode Windows WPF GUI for inspecting live `iptables` NAT chains (`PREROUTING`, `POSTROUTING`, `VSERVER`) on ASUS routers over SSH. Pairs directly with `Asus_DNS_Watchdog` so you can visually inspect the active `DNAT` redirect rules and hit counters.
 * [**PowerShell-Desktop-Shortcut-Creator**](https://github.com/2civics/PowerShell-Desktop-Shortcut-Creator) — Easily create clean, windowless desktop shortcuts for PowerShell GUI scripts.
 * [**PSGallery-Manager**](https://github.com/2civics/PSGallery-Manager) — Browse, install, update, and manage your PowerShell Gallery scripts from one place.
+
+### What's New in v1.0.1
+
+- **Code signing:** Now Authenticode-signed with my code-signing certificate.
+- **No functional changes:** Same code and behavior as the previous version—this patch bump is strictly to ship the signed release.
 
 ## License
 

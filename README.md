@@ -312,7 +312,7 @@ If guest interfaces appear on a separate bridge, duplicate the `iptables` and `i
 * [**PowerShell-Desktop-Shortcut-Creator**](https://github.com/2civics/PowerShell-Desktop-Shortcut-Creator) — Easily create clean, windowless desktop shortcuts for PowerShell GUI scripts.
 * [**PSGallery-Manager**](https://github.com/2civics/PSGallery-Manager) — Browse, install, update, and manage your PowerShell Gallery scripts from one place.
 
-### What's New in v1.0.1
+### What's New in v1.0.3
 
 - **Code signing:** Now Authenticode-signed with my code-signing certificate.
 - **No functional changes:** Same code and behavior as the previous version—this patch bump is strictly to ship the signed release.
